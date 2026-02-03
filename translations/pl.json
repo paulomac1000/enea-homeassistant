@@ -1,0 +1,35 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "title": "Enea e-BOK",
+                "description": "Wprowadź dane logowania do portalu Enea e-BOK",
+                "data": {
+                    "email": "Adres e-mail",
+                    "password": "Hasło"
+                }
+            }
+        },
+        "error": {
+            "invalid_auth": "Nieprawidłowy adres e-mail lub hasło",
+            "cannot_connect": "Nie udało się połączyć z Enea e-BOK",
+            "unknown": "Wystąpił nieoczekiwany błąd"
+        },
+        "abort": {
+            "already_configured": "To konto jest już skonfigurowane"
+        }
+    },
+    "entity": {
+        "sensor": {
+            "account_balance": {
+                "name": "Saldo konta"
+            },
+            "latest_invoice": {
+                "name": "Ostatnia faktura"
+            },
+            "energy_consumption": {
+                "name": "Zużycie energii"
+            }
+        }
+    }
+}

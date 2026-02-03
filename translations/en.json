@@ -1,0 +1,35 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "title": "Enea e-BOK",
+                "description": "Enter your Enea e-BOK credentials",
+                "data": {
+                    "email": "Email",
+                    "password": "Password"
+                }
+            }
+        },
+        "error": {
+            "invalid_auth": "Invalid email or password",
+            "cannot_connect": "Failed to connect to Enea e-BOK",
+            "unknown": "Unexpected error occurred"
+        },
+        "abort": {
+            "already_configured": "This account is already configured"
+        }
+    },
+    "entity": {
+        "sensor": {
+            "account_balance": {
+                "name": "Account balance"
+            },
+            "latest_invoice": {
+                "name": "Latest invoice"
+            },
+            "energy_consumption": {
+                "name": "Energy consumption"
+            }
+        }
+    }
+}
